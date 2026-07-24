@@ -1,16 +1,16 @@
-# React + Vite
+# Module 9A - Build Your First React Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+This is a React app created using Vite that renders a UserProfile and ContactCard component. The UserProfile component includes a name, bio, and image styled with inline CSS. The ContactCard component includes a email, phone number, and address also styled with inline CSS.
 
-Currently, two official plugins are available:
+## What I Learned
+- How to set up a React project using Vite
+- How to write and structure a functional React component
+- How to use JSX and inline styles
+- How to render a component in App.jsx
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Challenges
+I initially struggled with setting up the React workspace, and had minor bugs with CSS. To setup the React, I reread the instructions multiple times and consulted outside resources to find a solution. To solve my issue with CSS, I created a new property for text color, and the issue resolved. 
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Screenshot
+BrowserScreenshot.png
